@@ -41,9 +41,3 @@ separate build/publish pipeline.
 | `Zach.png`    | Team avatar — Zachary Pine (President)            |
 | `Alex.png`    | Team avatar — Alexander Herzog (Client Relationship Manager) |
 | `Brandon.png` | Team avatar — Brandon Bales (Communications Director) |
-
-## Repo notes
-
-This folder is its own git repository (remote:
-`git@github.com:media-arts-collective/nomac.org.git`), independent of the
-parent `vkv` monorepo it happens to live inside on disk.
