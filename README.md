@@ -13,12 +13,14 @@ A single static page (`index.html` + `style.css`) with:
 - A hero header with the org wordmark, tagline, a Stripe donation link, and
   a "Get Involved" mailto CTA.
 - **Current Projects** — Supernova, Projection Car, Bike Sound System.
+- **Programs** — the Virtual Krewe of Vaporwave, linking to its CV on kreweofvaporwave.com.
+- **Track Record** — contracted work since 2025 and the org's legal status.
 - **About Us** — org history/mission blurb.
 - **Team** — staff cards (Zachary Pine, Alexander Herzog, Brandon Bales)
   with circular avatar photos.
 - **Board of Directors** — officer list.
 - **Partners** — Cinema Sanctuary, Lafitte Greenway Partnership, Krewe de
-  Vélorévolte, Virtual Krewe of Vaporwave.
+  Vélorévolte.
 - **Contact** — mailto link (info@nomac.org).
 
 No build step, framework, or JS — plain HTML/CSS meant to be served as-is.
